@@ -4,13 +4,13 @@
 
 [简体中文](#新卡) · [English](#english)
 
-[v0.1.3 规则测试与互动记录 · Test results](logs/v0.1.3.md)
+[v0.1.4 规则测试与互动记录 · Test results](logs/v0.1.4.md)
 
 给《杀戮尖塔 2》的亡灵契约师加了四张牌，都在她自己的卡池里。
 
 ## 新卡
 
-### 点主 · Penumatized
+### 点主 · Pneumatize
 
 <img src="images/seal.png" width="320" alt="点主卡图">
 
@@ -23,7 +23,7 @@
 
 **升级**　费用降至 0。
 
-### 缓刑 · Probation
+### 缓刑 · Reprieve
 
 <img src="images/scales.png" width="320" alt="缓刑卡图">
 
@@ -81,9 +81,9 @@
 
 Osty Rites adds four cards to the Necrobinder’s card pool in *Slay the Spire 2*.
 
-### Penumatized
+### Pneumatize
 
-<img src="images/eng/seal.png" width="320" alt="Penumatized card">
+<img src="images/eng/seal.png" width="320" alt="Pneumatize card">
 
 **1 Energy · Rare Skill**
 
@@ -94,9 +94,9 @@ If Osty is alive, **Summon** 40 and **Rename** him Outis.
 
 **Upgrade** — Costs 0 Energy.
 
-### Probation
+### Reprieve
 
-<img src="images/eng/scales.png" width="320" alt="Probation card">
+<img src="images/eng/scales.png" width="320" alt="Reprieve card">
 
 **1 Energy · Uncommon Skill**
 
@@ -131,7 +131,7 @@ Hit once more for each creature that died this combat.
 
 ### Notes
 
-- Penumatized renames Osty to Outis by default. You can choose another name in the mod settings.
+- Pneumatize renames Osty to Outis by default. You can choose another name in the mod settings.
 - He still takes damage for you and benefits from Summon, but he no longer answers to the name “Osty.”
 - Once he dies, the next time you Summon, you’ll get Osty back.
 - Eusebeia spends all your Block. If you have 9 Block and play an unupgraded Eusebeia, you get one Soul and lose the remaining 4 Block too.
