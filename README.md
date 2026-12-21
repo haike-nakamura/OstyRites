@@ -1,10 +1,10 @@
 # Osty Rites · 亡灵契约师拓展
 
-作者　**HaikeNakamura**
+作者　**Glaukopis**
 
 [简体中文](#新卡) · [English](#english)
 
-[v0.1.2 规则测试与互动记录 · Test results](logs/v0.1.2.md)
+[v0.1.3 规则测试与互动记录 · Test results](logs/v0.1.3.md)
 
 给《杀戮尖塔 2》的亡灵契约师加了四张牌，都在她自己的卡池里。
 
