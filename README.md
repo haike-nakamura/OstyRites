@@ -8,7 +8,7 @@
 
 [v0.2.0 规则测试与互动记录 · Test results](logs/v0.2.0.md)
 
-给《杀戮尖塔 2》的亡灵契约师加了九张牌，都在她自己的卡池里。
+给《杀戮尖塔 2》的亡灵契约师设计了一些新卡，都在她自己的卡池里。
 
 ## 新卡
 
@@ -137,7 +137,7 @@
 
 ## English
 
-Osty Rites adds nine cards to the Necrobinder’s card pool in *Slay the Spire 2*.
+Osty Rites adds new cards to the Necrobinder’s card pool in *Slay the Spire 2*.
 
 ### Pneumatize
 
