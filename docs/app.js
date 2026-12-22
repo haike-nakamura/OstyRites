@@ -6,14 +6,14 @@ const cards=[
   {"id":"oblation","art":"oblation","cost":0,"common":true,"attack":false,"title":["供奉","Oblation"],"text":["奥斯提死去。\n将一张灵魂{|+}分别加入你的手牌和抽牌堆中。\n消耗。","Osty dies.\nAdd a Soul{|+} to your Hand and another to your Draw Pile.\nExhaust."],"note":["没有奥斯提也能获得两张灵魂。已经更名的手不会死去。","You still get both Souls if Osty is absent. A renamed hand survives."]},
   {"id":"goety","art":"goety","cost":2,"common":true,"attack":false,"title":["招祸","Goety"],"text":["召唤{9|11}。\n给予{12|14}层灾厄。","Summon {9|11}.\nApply {12|14} Doom."],"note":["先召唤，再给予灾厄。奥斯提更名后仍能获得召唤带来的生命值。","Summon resolves before Doom. A renamed hand still gains HP from Summon."]},
   {"id":"systole","art":"systole","cost":0,"uncommon":true,"attack":false,"title":["敛凶待时","Systole"],"text":["{|保留。\n}将奥斯提的最大生命值降至其当前生命值。\n获得等同于降低数值的格挡。","{|Retain.\n}Reduce Osty’s Max HP to his current HP.\nGain Block equal to the amount lost."],"note":["奥斯提有6/20点生命时，打出后变为6/6，你获得14点基础格挡。奥斯提已死或更名时没有效果。","At 6/20 HP, Osty goes to 6/6 and you gain 14 base Block. Nothing happens if he is dead or renamed."]},
-  {"id":"miasma","art":"miasma","cost":2,"uncommon":true,"attack":false,"title":["什伍连坐","Miasma"],"text":["给予{20|26}层灾厄。\n若目标的灾厄大于等于其当前生命值，立即杀死它，并给予所有其他敌人等同于目标死前灾厄层数的灾厄。","Apply {20|26} Doom.\nIf the target has at least as much Doom as HP, kill it immediately and apply its full Doom total to ALL other enemies."],"note":["目标剩25点生命、已有12层灾厄。再给予20层后，它会立即死亡，其他每名敌人各获得32层灾厄。只有最初的目标会被立即处决。","A target with 25 HP and 12 Doom dies when you add 20 Doom. Each other enemy gets 32 Doom. Only the original target can be killed immediately."]},
+  {"id":"miasma","art":"miasma","cost":2,"uncommon":true,"attack":false,"title":["什伍连坐","Miasma"],"text":["给予{20|26}层灾厄。\n若目标灾厄大于等于当前生命值，杀死它并给予其他敌人等量灾厄。","Apply {20|26} Doom.\nIf the target has at least as much Doom as HP, kill it and apply that much Doom to ALL other enemies."],"note":["目标剩25点生命、已有12层灾厄。再给予20层后，它会立即死亡，其他每名敌人各获得32层灾厄。只有最初的目标会被立即处决。","A target with 25 HP and 12 Doom dies when you add 20 Doom. Each other enemy gets 32 Doom. Only the original target can be killed immediately."]},
   {"id":"pharmakos","art":"pharmakos","cost":1,"uncommon":true,"attack":false,"title":["万厄一身","Pharmakos"],"text":["虚无。\n给予{10|14}层灾厄。\n将所有其他敌人身上的灾厄转移至该敌人身上。","Ethereal.\nApply {10|14} Doom.\nMove all Doom from ALL other enemies to this enemy."],"note":["其他敌人的灾厄合并后一次转移。有灾厄可转移时，厄运之衣触发两次，否则只触发一次。","Doom from all other enemies moves in a single batch. Shroud triggers twice if any Doom moves and once otherwise."]}
 ];
 const $=s=>document.querySelector(s), modal=$("dialog");
 let lang=0,filter=0,up=0,current=0;
 try{lang=localStorage.getItem("glau-language")==="en"?1:0}catch{}
 const t=(a,b)=>lang?b:a;
-const path=c=>"cards/"+t("","eng/")+c.art+(up?"-plus":"")+".png?v=020";
+const path=c=>"cards/"+t("","eng/")+c.art+(up?"-plus":"")+".png?v=021";
 const label=(c,language=lang)=>c.title[language]+(up?"+":"");
 function tierControl(id){
  if(!$(id))return;

@@ -100,7 +100,7 @@
 **2 费 · 罕见技能**
 
 给予20层灾厄。  
-若目标的灾厄大于等于其当前生命值，立即杀死它，并给予所有其他敌人等同于目标死前灾厄层数的灾厄。
+若目标灾厄大于等于当前生命值，杀死它并给予其他敌人等量灾厄。
 
 **升级**　给予26层灾厄。
 
@@ -227,7 +227,7 @@ Gain Block equal to the amount lost.
 **2 Energy · Uncommon Skill**
 
 Apply 20 Doom.  
-If the target has at least as much Doom as HP, kill it immediately and apply its full Doom total to ALL other enemies.
+If the target has at least as much Doom as HP, kill it and apply that much Doom to ALL other enemies.
 
 **Upgrade** — Apply 26 Doom.
 
