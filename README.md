@@ -4,6 +4,8 @@
 
 [简体中文](#新卡) · [English](#english)
 
+[项目网站 · Website](https://haike-nakamura.github.io/OstyRites/) · [卡牌图鉴 · Card gallery](https://haike-nakamura.github.io/OstyRites/#cards) · [Steam 创意工坊 · Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860551930)
+
 [v0.1.4 规则测试与互动记录 · Test results](logs/v0.1.4.md)
 
 给《杀戮尖塔 2》的亡灵契约师加了四张牌，都在她自己的卡池里。
