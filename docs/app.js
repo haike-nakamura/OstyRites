@@ -1,26 +1,19 @@
 const cards=[
-  {id:"pneumatize",art:"seal",cost:1,rare:true,title:["点主","Pneumatize"],
-   text:["如果奥斯提存活，召唤40，将其更名为奥提斯。\n消耗。","If Osty is alive, Summon 40 and Rename him Outis.\nExhaust."],
-   note:["更名后，他仍替你承伤，也能接受召唤。等他死后，下一次召唤出来的还是奥斯提。新名字可以在 Mod 设置里改。","Outis still takes damage for you and benefits from Summon. Once he dies, the next Summon brings Osty back. Choose a new name in the mod settings."],
-  },
-  {id:"reprieve",art:"scales",cost:1,title:["缓刑","Reprieve"],
-   text:["移除一名敌人身上至多{20|25}层灾厄。\n每移除1层，获得1点格挡。","Remove up to {20|25} Doom from an enemy.\nGain 1 Block per Doom removed."],
-   note:["敌人有23层灾厄时，缓刑会留下3层，获得20点基础格挡。升级后可移除全部23层。","Against 23 Doom, the base card leaves 3 and grants 20 base Block. The upgraded card removes all 23."],
-  },
-  {id:"eusebeia",art:"vessel",cost:0,title:["虔敬","Eusebeia"],
-   text:["失去所有格挡。\n每失去{5|4}点格挡，将一张灵魂加入你的抽牌堆。\n消耗。","Lose all Block.\nAdd a Soul into your Draw Pile for every {5|4} Block lost.\nExhaust."],
-   note:["9点格挡能换一张灵魂，升级后能换两张。无论哪种情况，剩下的格挡也会失去。","With 9 Block you get one Soul, or two after upgrading. Either way you lose all 9 Block."],
-  },
-  {id:"death-toll",art:"bell",cost:2,rare:true,attack:true,title:["命数","Death Toll"],
-   text:["奥斯提死去。召唤1。\n奥斯提造成6点伤害1次。你每召唤一次，造成的伤害增加{2|3}点。\n本场战斗中，每有一个生物死亡，额外造成伤害1次。","Osty dies. Summon 1.\nOsty deals 6 damage once. Increase this damage by {2|3} for each time you Summoned this combat.\nHit once more for each creature that died this combat."],
-   note:["召唤40也只算一次。牌面开头的召唤和奥斯提的死亡，都计入本次攻击。","Summon 40 counts once. Osty’s death and the Summon at the start of the card both count toward this attack."],
-  }
+  {"id":"pneumatize","art":"seal","cost":1,"rare":true,"attack":false,"title":["点主","Pneumatize"],"text":["如果奥斯提存活，召唤{30|40}，将其更名为奥提斯。\n消耗。","If Osty is alive, Summon {30|40} and Rename him Outis.\nExhaust."],"note":["更名后，他仍替你承伤，也能接受召唤。等他死后，下一次召唤出来的还是奥斯提。新名字可以在 Mod 设置里改。","Outis still takes damage for you and benefits from Summon. Once he dies, the next Summon brings Osty back. Choose a new name in the mod settings."]},
+  {"id":"reprieve","art":"scales","cost":1,"uncommon":true,"attack":false,"title":["缓刑","Reprieve"],"text":["移除一名敌人身上至多{20|10}层灾厄。\n每移除1层，获得{1|2}点格挡。","Remove up to {20|10} Doom from an enemy.\nGain {1|2} Block per Doom removed."],"note":["敌人有23层灾厄时，两版都能获得20点基础格挡。基础版留下3层灾厄，升级版留下13层。","Against 23 Doom, both versions grant 20 base Block. Reprieve leaves 3 Doom and Reprieve+ leaves 13."]},
+  {"id":"eusebeia","art":"vessel","cost":0,"uncommon":true,"attack":false,"title":["虔敬","Eusebeia"],"text":["失去所有格挡。\n每失去{5|4}点格挡，将一张灵魂加入你的抽牌堆。\n消耗。","Lose all Block.\nAdd a Soul to your Draw Pile for every {5|4} Block lost.\nExhaust."],"note":["9点格挡能换一张灵魂，升级后能换两张。无论哪种情况，剩下的格挡也会失去。","With 9 Block you get one Soul, or two after upgrading. Either way you lose all 9 Block."]},
+  {"id":"death-toll","art":"bell","cost":2,"rare":true,"attack":true,"title":["命数","Death Toll"],"text":["奥斯提死去。召唤1。\n奥斯提造成的伤害为本场战斗中你召唤次数的{2|3}倍，攻击次数等于本场战斗中生物死亡的次数。\n消耗。","Osty dies. Summon 1.\nOsty hits once per death this combat. Each hit deals {2|3} damage for each time you Summoned this combat.\nExhaust."],"note":["召唤40也只算一次。算上这张牌实际触发的死亡和召唤，如果你召唤了5次、共有3个生物死亡，基础伤害为10点打3次，升级后为15点打3次。","Summon 40 counts once. Including deaths and Summons from this card, five Summons and three deaths give three hits of 10, or three hits of 15 after upgrading."]},
+  {"id":"oblation","art":"oblation","cost":0,"common":true,"attack":false,"title":["供奉","Oblation"],"text":["奥斯提死去。\n将一张灵魂{|+}分别加入你的手牌和抽牌堆中。\n消耗。","Osty dies.\nAdd a Soul{|+} to your Hand and another to your Draw Pile.\nExhaust."],"note":["没有奥斯提也能获得两张灵魂。已经更名的手不会死去。","You still get both Souls if Osty is absent. A renamed hand survives."]},
+  {"id":"goety","art":"goety","cost":2,"common":true,"attack":false,"title":["招祸","Goety"],"text":["召唤{9|11}。\n给予{12|14}层灾厄。","Summon {9|11}.\nApply {12|14} Doom."],"note":["先召唤，再给予灾厄。奥斯提更名后仍能获得召唤带来的生命值。","Summon resolves before Doom. A renamed hand still gains HP from Summon."]},
+  {"id":"systole","art":"systole","cost":0,"uncommon":true,"attack":false,"title":["敛凶待时","Systole"],"text":["{|保留。\n}将奥斯提的最大生命值降至其当前生命值。\n获得等同于降低数值的格挡。","{|Retain.\n}Reduce Osty’s Max HP to his current HP.\nGain Block equal to the amount lost."],"note":["奥斯提有6/20点生命时，打出后变为6/6，你获得14点基础格挡。奥斯提已死或更名时没有效果。","At 6/20 HP, Osty goes to 6/6 and you gain 14 base Block. Nothing happens if he is dead or renamed."]},
+  {"id":"miasma","art":"miasma","cost":2,"uncommon":true,"attack":false,"title":["什伍连坐","Miasma"],"text":["给予{20|26}层灾厄。\n若目标的灾厄大于等于其当前生命值，立即杀死它，并给予所有其他敌人等同于目标死前灾厄层数的灾厄。","Apply {20|26} Doom.\nIf the target has at least as much Doom as HP, kill it immediately and apply its full Doom total to ALL other enemies."],"note":["目标剩25点生命、已有12层灾厄。再给予20层后，它会立即死亡，其他每名敌人各获得32层灾厄。只有最初的目标会被立即处决。","A target with 25 HP and 12 Doom dies when you add 20 Doom. Each other enemy gets 32 Doom. Only the original target can be killed immediately."]},
+  {"id":"pharmakos","art":"pharmakos","cost":1,"uncommon":true,"attack":false,"title":["万厄一身","Pharmakos"],"text":["虚无。\n给予{10|14}层灾厄。\n将所有其他敌人身上的灾厄转移至该敌人身上。","Ethereal.\nApply {10|14} Doom.\nMove all Doom from ALL other enemies to this enemy."],"note":["其他敌人的灾厄合并后一次转移。有灾厄可转移时，厄运之衣触发两次，否则只触发一次。","Doom from all other enemies moves in a single batch. Shroud triggers twice if any Doom moves and once otherwise."]}
 ];
 const $=s=>document.querySelector(s), modal=$("dialog");
 let lang=0,filter=0,up=0,current=0;
 try{lang=localStorage.getItem("glau-language")==="en"?1:0}catch{}
 const t=(a,b)=>lang?b:a;
-const path=c=>"cards/"+t("","eng/")+c.art+(up?"-plus":"")+".png";
+const path=c=>"cards/"+t("","eng/")+c.art+(up?"-plus":"")+".png?v=020";
 const label=(c,language=lang)=>c.title[language]+(up?"+":"");
 function tierControl(id){
  if(!$(id))return;
@@ -66,9 +59,9 @@ function show(){
  $("#portrait").src=path(c);$("#portrait").alt=label(c);
  $("#name").textContent=label(c);
  $("#name").classList.toggle("upgraded",!!up);
- $("#meta").textContent=(up&&current===0?0:c.cost)+t(" 费 · "," Energy · ")+(c.rare?t("稀有","Rare "):t("罕见","Uncommon "))+(c.attack?t("攻击","Attack"):t("技能","Skill"));
+ $("#meta").textContent=c.cost+t(" 费 · "," Energy · ")+(c.rare?t("稀有","Rare "):c.common?t("普通","Common "):t("罕见","Uncommon "))+(c.attack?t("攻击","Attack"):t("技能","Skill"));
  tierControl("#tier");
- $("#effect").innerHTML=c.text[lang].replace(/\{(\d+)\|(\d+)\}/g,(_,a,b)=>up?"<mark>"+b+"</mark>":a);
+ $("#effect").innerHTML=c.text[lang].replace(/\{([^|{}]*)\|([^{}]*)\}/g,(_,a,b)=>up?"<mark>"+b+"</mark>":a);
  $("#note").textContent=c.note[lang];
  $("#number").textContent=(l.indexOf(current)+1)+" / "+l.length;
  $("#prev").disabled=$("#next").disabled=l.length===1;
