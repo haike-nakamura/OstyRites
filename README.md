@@ -6,7 +6,7 @@
 
 [项目网站 · Website](https://haike-nakamura.github.io/OstyRites/) · [卡牌图鉴 · Card gallery](https://haike-nakamura.github.io/OstyRites/#cards) · [Steam 创意工坊 · Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860551930)
 
-[v0.2.0 规则测试与互动记录 · Test results](logs/v0.2.0.md)
+[v0.2.2 规则测试与互动记录 · Test results](logs/v0.2.2.md)
 
 给《杀戮尖塔 2》的亡灵契约师设计了一些新卡，都在她自己的卡池里。
 
@@ -45,7 +45,7 @@
 每失去5点格挡，将一张灵魂加入你的抽牌堆。  
 消耗。
 
-**升级**　每失去4点格挡，加入一张灵魂。
+**升级**　每失去4点格挡，将一张灵魂加入抽牌堆。
 
 ### 命数 · Death Toll
 
@@ -54,10 +54,11 @@
 **2 费 · 稀有攻击**
 
 奥斯提死去。召唤1。  
-奥斯提造成的伤害为本场战斗中你召唤次数的2倍，攻击次数等于本场战斗中生物死亡的次数。  
+奥斯提造成2倍召唤次数的伤害。  
+本场战斗中每有一个生物死亡，重复一次。  
 消耗。
 
-**升级**　每次召唤贡献3点伤害。
+**升级**　每次攻击的伤害为召唤次数的3倍。
 
 ### 供奉 · Oblation
 
@@ -66,7 +67,7 @@
 **0 费 · 普通技能**
 
 奥斯提死去。  
-将一张灵魂分别加入你的手牌和抽牌堆中。  
+在你的手牌和抽牌堆中各加入一张灵魂。  
 消耗。
 
 **升级**　两张灵魂均升级。
@@ -82,25 +83,25 @@
 
 **升级**　召唤11，给予14层灾厄。
 
-### 敛凶待时 · Systole
+### 捡骨 · Systole
 
-<img src="images/systole.png" width="300" alt="敛凶待时">
+<img src="images/systole.png" width="300" alt="捡骨">
 
 **0 费 · 罕见技能**
 
-将奥斯提的最大生命值降至其当前生命值。  
-获得等同于降低数值的格挡。
+将奥斯提的最大生命值降至当前生命值。  
+每降低1点，获得1点格挡。
 
 **升级**　增加保留。
 
-### 什伍连坐 · Miasma
+### 一祸千里 · Miasma
 
-<img src="images/miasma.png" width="300" alt="什伍连坐">
+<img src="images/miasma.png" width="300" alt="一祸千里">
 
 **2 费 · 罕见技能**
 
 给予20层灾厄。  
-若目标灾厄大于等于当前生命值，杀死它并给予其他敌人等量灾厄。
+若目标的灾厄大于等于其当前生命值，杀死它，并将其全部灾厄复制给其他敌人。
 
 **升级**　给予26层灾厄。
 
@@ -112,9 +113,9 @@
 
 虚无。  
 给予10层灾厄。  
-将所有其他敌人身上的灾厄转移至该敌人身上。
+将其他敌人的全部灾厄转移给目标。
 
-**升级**　给予14层灾厄，保留虚无。
+**升级**　给予14层灾厄。仍有虚无。
 
 ## 备注
 
@@ -172,7 +173,7 @@ Lose all Block.
 Add a Soul to your Draw Pile for every 5 Block lost.  
 Exhaust.
 
-**Upgrade** — Gain a Soul for every 4 Block lost.
+**Upgrade** — Add a Soul to your Draw Pile for every 4 Block lost.
 
 ### Death Toll
 
@@ -181,7 +182,8 @@ Exhaust.
 **2 Energy · Rare Attack**
 
 Osty dies. Summon 1.  
-Osty hits once per death this combat. Each hit deals 2 damage for each time you Summoned this combat.  
+Osty deals 2 damage for each time you Summoned this combat.  
+Repeat the attack once per death this combat.  
 Exhaust.
 
 **Upgrade** — Each Summon contributes 3 damage per hit.
@@ -193,7 +195,7 @@ Exhaust.
 **0 Energy · Common Skill**
 
 Osty dies.  
-Add a Soul to your Hand and another to your Draw Pile.  
+Add a Soul to your Hand and a Soul to your Draw Pile.  
 Exhaust.
 
 **Upgrade** — Both Souls are upgraded.
@@ -227,7 +229,7 @@ Gain Block equal to the amount lost.
 **2 Energy · Uncommon Skill**
 
 Apply 20 Doom.  
-If the target has at least as much Doom as HP, kill it and apply that much Doom to ALL other enemies.
+If the target has at least as much Doom as HP, kill it and copy its Doom to ALL other enemies.
 
 **Upgrade** — Apply 26 Doom.
 
@@ -239,7 +241,7 @@ If the target has at least as much Doom as HP, kill it and apply that much Doom 
 
 Ethereal.  
 Apply 10 Doom.  
-Move all Doom from ALL other enemies to this enemy.
+Move all Doom from other enemies to the target.
 
 **Upgrade** — Apply 14 Doom. Ethereal stays.
 
